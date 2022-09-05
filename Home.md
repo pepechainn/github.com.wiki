@@ -1,5 +1,5 @@
 
-[Genesis File](https://docs.pepecha.in/#/Whitepaper?id=genesis-file)
+## [Genesis File](https://docs.pepecha.in/#/Whitepaper?id=genesis-file)
 This document explains how PEPE chain is Structured
 
 [What is a Genesis File](https://docs.pepecha.in/#/Whitepaper?id=what-is-a-genesis-file)
